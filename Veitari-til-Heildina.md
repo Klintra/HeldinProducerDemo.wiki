@@ -213,10 +213,25 @@ Leita eftir _Java Build Path_ sum myndin vísur niðanfyri.
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25631437/bb06d832-2f70-11e7-9fda-8824a12e6c3f.png)
 
+Vel _Add Library_ og _CXF Runtime_
 
+![](https://cloud.githubusercontent.com/assets/22275131/25642036/8d5494a2-2f97-11e7-92cd-9104b6fa5494.png)
 
-# Stovna web.xml fílu
+Á næsta skermi er helst neyðugt at stovna eina tilvísing til Apache CXF.
 
-Høgra-klikk á prosjektið í Eclipse og vel "Java EE Tools -> Generate Deploym![](https://cloud.githubusercontent.com/assets/22275131/25631437/bb06d832-2f70-11e7-9fda-8824a12e6c3f.png)![](https://cloud.githubusercontent.com/assets/22275131/25628147/7c7fec12-2f65-11e7-9a38-345cadfee002.png)ent Descriptor"
+![](https://cloud.githubusercontent.com/assets/22275131/25642088/d6605d5c-2f97-11e7-89a1-c627e433dea4.png)
 
-![](https://cloud.githubusercontent.com/assets/22275131/25625919/21d0010a-2f5e-11e7-90c0-304456f0b844.png)
+Trýst á "Configure installed libraries" og vel _Add..._
+
+![](https://cloud.githubusercontent.com/assets/22275131/25642118/19afc93a-2f98-11e7-8c58-cab4c058f06f.png)
+
+Vel faldaran har Apache CXF 3.1.11 er installera og trýst á _Finish_. Á næsta skerminum setur tú flugubein við nýggju tilvísingina til Apache CXF 3.1.11 og trýstur á **Ok**.
+
+![](https://cloud.githubusercontent.com/assets/22275131/25642181/7c12f93a-2f98-11e7-9344-f88b613e3fb1.png)
+
+Vel tilvísingina til _Apache CXF 3.1.11_ og trýst á **Finish**.
+
+Nú skuldi yvirlitið yvir Libraries sæð soleiðis út:
+
+![](https://cloud.githubusercontent.com/assets/22275131/25642266/082243ae-2f99-11e7-8518-6c87c7e4c772.png)
+
