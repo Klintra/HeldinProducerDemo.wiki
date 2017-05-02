@@ -10,7 +10,9 @@ Gjøgnumgongdin byggur á tilfarið frá Java-workshoppini um Heldina, men útgr
 
 Vegleiðingar viðvíkandi hesum eru at finna á síðuni http://www.talgildu.fo/heldin/heldin/
 
-Í samband við hetta dømi er ein veitari við navninum `kli-util-v1` skrásettur í test-trygdarambætaranum hjá Klintra. Tá skrásetingin er góðkent sæst hetta í umsitingarskipanini hjá trygdarambætaranum. Loggað á umsitingina av trygdarambætaranum og í valmyndini velur tú "Databases/Registries". Nú sæst eitt yvirlit yvir skrásettar vevtænastuveitarar. Um veitarin ikki var góðkendur, so hevði veitara-navnið verið litað reytt.
+Í samband við hetta dømi er ein veitari við navninum `kli-util-v1` skrásettur í test-trygdarambætaranum hjá Klintra. Tá skrásetingin er góðkend sæst hetta í umsitingarskipanini hjá trygdarambætaranum. 
+
+Loggað á umsitingina av trygdarambætaranum og í valmyndini velur tú "Databases/Registries". Nú sæst eitt yvirlit yvir skrásettar vevtænastuveitarar. Um veitarin ikki var góðkendur, so hevði veitara-navnið verið litað reytt.
  
 ![](https://cloud.githubusercontent.com/assets/22275131/25604326/e39d1040-2f02-11e7-883d-755dfe8d4145.png)
 
@@ -36,3 +38,16 @@ Tendra Eclipse og stovna eitt nýtt prosjekt. Í valmyndini velur tú "File->New
 * Peika á Apache Tomcat 7 sum "Target runtime"
 * Trýst á ”Finish” soleiðis at prosjektið verður stovnað
 
+# Stovna WSDL-fílu
+
+Dokumentatiónin av X-Road viðmælur at vevtænastan fyrst verður definera í WSDL-skjalinum. Hetta verður eisini nevnt [Contract-First](http://docs.spring.io/spring-ws/sites/1.5/reference/html/why-contract-first.html). 
+
+Men afturat vanligu WSDL 1.1 spesifikatiónini, so krevur Heldin at nøkur serlig _name space_ og feltir er ásett í WSDL-skjalinum (sí [http://x-road.ee/docs/eng/x-road_service_protocol.pdf](http://x-road.ee/docs/eng/x-road_service_protocol.pdf).
+
+
+
+# Stovna web.xml fílu
+
+Høgra-klikk á prosjektið í Eclipse og vel "Java EE Tools -> Generate Deployment Descriptor"
+
+![](https://cloud.githubusercontent.com/assets/22275131/25625919/21d0010a-2f5e-11e7-90c0-304456f0b844.png)
