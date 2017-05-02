@@ -44,6 +44,20 @@ Dokumentatiónin av X-Road viðmælur at vevtænastan fyrst verður definera í 
 
 Men afturat vanligu WSDL 1.1 spesifikatiónini, so krevur Heldin at nøkur serlig _name space_ og feltir er ásett í WSDL-skjalinum (sí [http://x-road.ee/docs/eng/x-road_service_protocol.pdf](http://x-road.ee/docs/eng/x-road_service_protocol.pdf).
 
+Til hesa gjøgnumgongdina er ein skabelón at finna í fíluni. Skabelónin inniheldur grund-bygnaðin av einum WSDL-skjali sum krevst av einum veitaratænastu. 
+
+Í Eclipse-prosjektinum far undir WebContent og stovna fíluna `WEB-INF/wsdl/heldinVeitari.wsdl`. Kopiera alt frá wsdl-skabelóni til ný-stovnaðu WSDL-fíluna. 
+
+## Áset veitara-navn í WSDL-fílu
+
+Fyrst skal navnið á veitara-tænastuni ásetast í WSDL-fíluna.
+
+Hetta er á øllum teimum støðum har tað í skabelónini stendur `<!--PRODUCER-->`.
+
+![](https://cloud.githubusercontent.com/assets/22275131/25626827/071f56be-2f61-11e7-9acd-a8d6e01729e1.png)
+
+Brúka _Find/Replace_ í Eclipse og broyt `<!--PRODUCER-->` til `kli-util-v1`. Hetta skal viðføra 5 rættingar í WSDL-skjalinum. 
+
 
 
 # Stovna web.xml fílu
