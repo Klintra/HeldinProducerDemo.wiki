@@ -134,9 +134,35 @@ Kopiera WSDL-koduna niðanfyri inn í WSDL-fíluna har tað stendur _Insert impl
     </element>
 
 
+## Tillaga WSDL-fílu, messages
+
+Síðani skulu message-elementini kopierast inn í WSDL-fíluna har tað stendur _Insert implementation specific messages_:
+
+![](https://cloud.githubusercontent.com/assets/22275131/25628038/0e7dd2f6-2f65-11e7-82c8-7257a795ed20.png)
+
+	<message name="addNumbers">
+		<part name="body" element="tns:addNumbers"/>
+	</message>
+	<message name="addNumbersResponse">
+		<part name="body" element="tns:addNumbersResponse"/>
+	</message>
+
+## Tillaga WSDL-fílu, operation
+
+Undir _portType_ í WSDL-skjalinum skal nú definerast operatiónin _addNumbers_.
+
+Kopiera WSDL-koduna niðnafyri inn har sum tað stendur _insert implementation specific operations_
+
+![](https://cloud.githubusercontent.com/assets/22275131/25628147/7c7fec12-2f65-11e7-9a38-345cadfee002.png)
+
+		<operation name="addNumbers">
+			<documentation><xrd:title>addNumbers</xrd:title></documentation>
+			<input message="tns:addNumbers"/>
+			<output message="tns:addNumbersResponse"/>
+		</operation>
 
 # Stovna web.xml fílu
 
-Høgra-klikk á prosjektið í Eclipse og vel "Java EE Tools -> Generate Deployment Descriptor"
+Høgra-klikk á prosjektið í Eclipse og vel "Java EE Tools -> Generate Deploym![](https://cloud.githubusercontent.com/assets/22275131/25628147/7c7fec12-2f65-11e7-9a38-345cadfee002.png)ent Descriptor"
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25625919/21d0010a-2f5e-11e7-90c0-304456f0b844.png)
