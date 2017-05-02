@@ -29,3 +29,10 @@ Stýriskipanini er Windows 10
 
 Tendra Eclipse og stovna eitt nýtt prosjekt. Í valmyndini velur tú "File->New->Dynamic Web Project"
 
+![](https://cloud.githubusercontent.com/assets/22275131/25605885/4e7d9b18-2f0e-11e7-8848-f8d54c1962f9.png)
+
+* Gev prosjektinum navn "HeldinVeitari".
+* Vel eina "Project Location" 
+* Peika á Apache Tomcat 7 sum "Target runtime"
+* Trýst á ”Finish” soleiðis at prosjektið verður stovnað
+
