@@ -75,6 +75,8 @@ Kopiera WSDL-koduna niðanfyri inn í WSDL-fíluna har tað stendur _Insert impl
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25627533/279bf1ac-2f63-11e7-8c94-6b27f9bd1f4b.png)
 
+WSDL-kodan at kopiera:
+
     <element name="addNumbers">
 	<complexType>
 	  <sequence>
@@ -140,6 +142,8 @@ Síðani skulu message-elementini kopierast inn í WSDL-fíluna har tað stendur
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25628038/0e7dd2f6-2f65-11e7-82c8-7257a795ed20.png)
 
+WSDL-kodan at kopiera:
+
 	<message name="addNumbers">
 		<part name="body" element="tns:addNumbers"/>
 	</message>
@@ -147,7 +151,7 @@ Síðani skulu message-elementini kopierast inn í WSDL-fíluna har tað stendur
 		<part name="body" element="tns:addNumbersResponse"/>
 	</message>
 
-## Tillaga WSDL-fílu, operation
+## Tillaga WSDL-fílu, portType/operation
 
 Undir _portType_ í WSDL-skjalinum skal nú definerast operatiónin _addNumbers_.
 
@@ -155,10 +159,48 @@ Kopiera WSDL-koduna niðnafyri inn har sum tað stendur _insert implementation s
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25628147/7c7fec12-2f65-11e7-9a38-345cadfee002.png)
 
+WSDL-kodan at kopiera:
+
 		<operation name="addNumbers">
 			<documentation><xrd:title>addNumbers</xrd:title></documentation>
 			<input message="tns:addNumbers"/>
 			<output message="tns:addNumbersResponse"/>
+		</operation>
+
+## Tillaga WSDL-fílu, binding/operation
+
+Til seinast skal operatiónin eisini skrásetast sum ein _SOAP_-tænasta í WSDL-skjalinum.
+
+Kopiera koduna niðanfyri omanfyri operatiónina _listMethods_ sum sæst á myndini niðanfyri.
+
+Legg merki til:
+
+* Serliga `xrd:version` felti
+* Definitiónina av _header_-feltinum í bæði _input_ og _output_ pørtunum.
+
+![](https://cloud.githubusercontent.com/assets/22275131/25628353/331dc084-2f66-11e7-97b6-c1a432c3d411.png)
+
+WSDL-kodan at kopiera:
+
+		<operation name="addNumbers">
+			<soap:operation soapAction="" style="document"/>
+			<xrd:version>v1</xrd:version>
+			<input>
+				<soap:body parts="body" use="literal"/>
+				<soap:header message="tns:standardheader" part="consumer" use="literal"/>
+				<soap:header message="tns:standardheader" part="producer" use="literal"/>
+				<soap:header message="tns:standardheader" part="userId" use="literal"/>
+				<soap:header message="tns:standardheader" part="id" use="literal"/>
+				<soap:header message="tns:standardheader" part="service" use="literal"/>
+			</input>
+			<output>
+				<soap:body parts="body" use="literal"/>
+				<soap:header message="tns:standardheader" part="consumer" use="literal"/>
+				<soap:header message="tns:standardheader" part="producer" use="literal"/>
+				<soap:header message="tns:standardheader" part="userId" use="literal"/>
+				<soap:header message="tns:standardheader" part="id" use="literal"/>
+				<soap:header message="tns:standardheader" part="service" use="literal"/>
+			</output>
 		</operation>
 
 # Stovna web.xml fílu
