@@ -64,16 +64,16 @@ Brúka _Find/Replace_ í Eclipse og broyt `<!--PRODUCER-->` til `kli-util-v1`. H
 
 Fyrsta broytingin í WSDL-fíluni er at áseta schema-broytingar til _request_ og _response_ elementini.
 
-Í WSDL-skabelónini skulu skema-broytingar innsetast har tað stendur _Insert implementation specific schema_
-
-![](https://cloud.githubusercontent.com/assets/22275131/25627533/279bf1ac-2f63-11e7-8c94-6b27f9bd1f4b.png)
-
-XML-kodan niðanfyri vísur WSDL-elementini fyri _addNumbers_ og _addNumbersResponse_ skulu kopierast inn í WSDL-fíluna.
+XML-kodan niðanfyri vísur WSDL-elementini fyri _addNumbers_ og _addNumbersResponse_.
 
 Legg merki til:
 
 * `xrd:title` feltini, sum eru frá x-road namespace'inum.
 * _Request_-parametrarnir verða endurtiknir í _addNumbersResponse_ definitiónini.
+
+Kopiera WSDL-koduna niðanfyri inn í WSDL-fíluna har tað stendur _Insert implementation specific schema_:
+
+![](https://cloud.githubusercontent.com/assets/22275131/25627533/279bf1ac-2f63-11e7-8c94-6b27f9bd1f4b.png)
 
     <element name="addNumbers">
 	<complexType>
