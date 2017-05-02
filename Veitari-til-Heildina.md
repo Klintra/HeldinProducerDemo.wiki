@@ -10,4 +10,22 @@ Gjøgnumgongdin byggur á tilfarið frá Java-workshoppini um Heldina, men útgr
 
 Vegleiðingar viðvíkandi hesum eru at finna á síðuni http://www.talgildu.fo/heldin/heldin/
 
+Í samband við hetta dømi er ein veitari við navninum `kli-util-v1` skrásettur í test-trygdarambætaranum hjá Klintra. Tá skrásetingin er góðkent sæst hetta í umsitingarskipanini hjá trygdarambætaranum. Loggað á umsitingina av trygdarambætaranum og í valmyndini velur tú "Databases/Registries". Nú sæst eitt yvirlit yvir skrásettar vevtænastuveitarar. Um veitarin ikki var góðkendur, so hevði veitara-navnið verið litað reytt.
  
+![](https://cloud.githubusercontent.com/assets/22275131/25604326/e39d1040-2f02-11e7-883d-755dfe8d4145.png)
+
+# Umhvørvi
+
+Til menningina er brúkt fylgjandi:
+
+* Java 1.8.101
+* Eclipse Luna
+* Apache CXF 3.1.11
+* Apache Tomcat 7.0.75
+
+Stýriskipanini er Windows 10
+
+# Stovnað prosjekt
+
+Tendra Eclipse og stovna eitt nýtt prosjekt. Í valmyndini velur tú "File->New->Dynamic Web Project"
+
