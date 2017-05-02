@@ -171,14 +171,14 @@ WSDL-kodan at kopiera:
 
 Til seinast skal operatiónin eisini skrásetast sum ein _SOAP_-tænasta í WSDL-skjalinum.
 
-Kopiera koduna niðanfyri omanfyri operatiónina _listMethods_ sum sæst á myndini niðanfyri.
+Kopiera koduna niðanfyri inn í WSDL-fíluna har tað stendur _Insert implementation specific binding_.
 
 Legg merki til:
 
 * Serliga `xrd:version` felti
 * Definitiónina av _header_-feltinum í bæði _input_ og _output_ pørtunum.
 
-![](https://cloud.githubusercontent.com/assets/22275131/25628353/331dc084-2f66-11e7-97b6-c1a432c3d411.png)
+![](https://cloud.githubusercontent.com/assets/22275131/25631154/d357fef8-2f6f-11e7-8b02-3dc800369bbc.png)
 
 WSDL-kodan at kopiera:
 
@@ -203,8 +203,20 @@ WSDL-kodan at kopiera:
 			</output>
 		</operation>
 
+# Framleiða Java-fílur frá WSDL
+
+Síðani skulu vit brúka [Apache CXF](http://cxf.apache.org/) at framleiða Java-fílur frá WSDL-fíluni. Framleidda Java-kodan verður grundarlagi undir SOAP veitaratænastuni.
+
+Høgra-klikk á prosjektið í Eclipse og vel _Properties_.
+
+Leita eftir _Java Build Path_ sum myndin vísur niðanfyri.
+
+![](https://cloud.githubusercontent.com/assets/22275131/25631437/bb06d832-2f70-11e7-9fda-8824a12e6c3f.png)
+
+
+
 # Stovna web.xml fílu
 
-Høgra-klikk á prosjektið í Eclipse og vel "Java EE Tools -> Generate Deploym![](https://cloud.githubusercontent.com/assets/22275131/25628147/7c7fec12-2f65-11e7-9a38-345cadfee002.png)ent Descriptor"
+Høgra-klikk á prosjektið í Eclipse og vel "Java EE Tools -> Generate Deploym![](https://cloud.githubusercontent.com/assets/22275131/25631437/bb06d832-2f70-11e7-9fda-8824a12e6c3f.png)![](https://cloud.githubusercontent.com/assets/22275131/25628147/7c7fec12-2f65-11e7-9a38-345cadfee002.png)ent Descriptor"
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25625919/21d0010a-2f5e-11e7-90c0-304456f0b844.png)
