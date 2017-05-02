@@ -58,6 +58,81 @@ Hetta er á øllum teimum støðum har tað í skabelónini stendur `<!--PRODUCE
 
 Brúka _Find/Replace_ í Eclipse og broyt `<!--PRODUCER-->` til `kli-util-v1`. Hetta skal viðføra 5 rættingar í WSDL-skjalinum. 
 
+![](https://cloud.githubusercontent.com/assets/22275131/25626906/43d87ec8-2f61-11e7-9638-ac9bb168022b.png)
+
+## Tillaga WSDL-fílu, schema
+
+Fyrsta broytingin í WSDL-fíluni er at áseta schema-broytingar til _request_ og _response_ elementini.
+
+Í WSDL-skabelónini skulu skema-broytingar innsetast har tað stendur _Insert implementation specific schema_
+
+![](https://cloud.githubusercontent.com/assets/22275131/25627533/279bf1ac-2f63-11e7-8c94-6b27f9bd1f4b.png)
+
+XML-kodan niðanfyri vísur WSDL-elementini fyri _addNumbers_ og _addNumbersResponse_ skulu kopierast inn í WSDL-fíluna.
+
+Legg merki til:
+
+* `xrd:title` feltini, sum eru frá x-road namespace'inum.
+* _Request_-parametrarnir verða endurtiknir í _addNumbersResponse_ definitiónini.
+
+    <element name="addNumbers">
+	<complexType>
+	  <sequence>
+		<element name="request">
+		  <complexType>
+			<sequence>
+			  <element name="firstInteger" type="integer">
+				<annotation>
+				  <appinfo>
+					<xrd:title xml:lang="en">First integer in addition</xrd:title>
+				  </appinfo>
+				</annotation>
+			  </element>
+			  <element name="secondInteger" type="integer">
+				<annotation>
+				  <appinfo>
+					<xrd:title xml:lang="en">Second integer in addition</xrd:title>
+				  </appinfo>
+				</annotation>
+			  </element>
+			</sequence>
+		  </complexType>
+		</element>
+	  </sequence>
+	</complexType>
+	</element>
+	<element name="addNumbersResponse">
+	<complexType>
+	  <sequence>
+		<element name="request">
+		  <complexType>
+			<sequence>
+			  <element name="firstInteger" type="integer">
+			  </element>
+			  <element name="secondInteger" type="integer">
+			  </element>
+			</sequence>
+		  </complexType>
+		</element>
+		<element name="response">
+		  <complexType>
+			<sequence>
+			  <element minOccurs="0" name="faultCode" type="xrd:faultCode"/>
+			  <element minOccurs="0" name="faultString" type="xrd:faultString"/>
+			  <element name="result" type="integer">
+				<annotation>
+				  <appinfo>
+					<xrd:title xml:lang="en">Result of addition</xrd:title>
+				  </appinfo>
+				</annotation>
+			  </element>
+			</sequence>
+		  </complexType>
+		</element>
+	  </sequence>
+	</complexType>
+    </element>
+
 
 
 # Stovna web.xml fílu
