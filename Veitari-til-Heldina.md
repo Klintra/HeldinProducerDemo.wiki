@@ -452,3 +452,44 @@ Til hetta krevst at tænastan koyrir á einari maskinu sum kann kallast frá try
 
 Í hesum døminum havi eg innstallera Tomcat á ein servara sum er sjónligur frá trygdarambætaranum.
 
+Ovast í skjalinum nevndu vit skrásetingina av einum góðkendum vevtænastuveitara í trygdarambætaranum.
+
+Loggað aftur á  umsitingina av trygdarambætaranum og í valmyndini velur tú "Databases/Registries". Vel trygdarambætaran (í mínum føri kli-util-v1) sum skal verða brúkari av vev-tænastuni, og trýst á "Adapter Settings".
+
+> Í mínum føri brúki eg sama trygdarambætara sum brúkara
+
+Á hesum skerminum er nú møguligt at uppseta tilvísingarnar til vævtænastuna.
+
+![](https://cloud.githubusercontent.com/assets/22275131/25683350/11276cd6-305c-11e7-8256-04ec7f21d880.png)
+
+Tá hetta er gjørt trýstur tú á *Save* og vendur aftur til yvirlitið "Databases".
+
+Fyri at geva tær sjálvum atgongd at kalla tænastuna er neyðugt við uppseting í "Access Rights".
+
+Rættindini verða ásett við at velja tína organisatión, og síðani tað funktiónina sum skal hava atgongd at kalla veitaratænastuna.
+
+> Um tín organisatión ikki sæst í listanum, trýst so á "Add" og síðani flugubein í "Display Organizations" ovast til høgru.
+> Vel tína organization og trýst á "Save"
+> Nú skuldi organsatiónin verið sjónlig
+
+![](https://cloud.githubusercontent.com/assets/22275131/25683561/04fbff84-305d-11e7-9694-1c32310b1711.png)
+
+> Um funktiónin addNumbers ikki sæst í listanum til høgru, royn so at trýsta á knappin "Refresh" niðast til høgru.
+
+Tá rættindini eru upp á pláss, skuldi verið møguligt at kalla tænastuna umvegis heldini.
+
+Far aftur til SoapUI og vel "File->New SOAP Project".
+
+Í mínum førum skal eg nú peika til fylgjandi URL fyri at lesa WSDL-fíluna:
+
+     http://kli-ss/cgi-bin/uriproxy?producer=kli-util-v1
+
+> kli-ss peikar á trygdarambætaran sum er brúkari av vevtænastuni.
+
+Stovna aftur ein addNumbers-request, men minst til at rætta URL'in soleiðis at hann peikar á "/cgi-bin/consumer_proxy" á trygdarambætara sum er vevtænastu-brúkari. Í mínum føri er URL'urin:
+
+    http://kli-ss/cgi-bin/consumer_proxy
+
+Dømi niðanfyr vísur fyrispurning og svar, av einum kallið yvir Heldina:
+
+![](https://cloud.githubusercontent.com/assets/22275131/25683920/bca19026-305e-11e7-869f-38ed9167b85f.png)
