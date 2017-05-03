@@ -47,7 +47,7 @@ Men afturat vanligu WSDL 1.1 spesifikatiónini, so krevur Heldin at nøkur serli
 
 Til hesa gjøgnumgongdina er ein skabelón at finna í fíluni. Skabelónin inniheldur grund-bygnaðin av einum WSDL-skjali sum krevst av einum veitaratænastu. 
 
-Í Eclipse-prosjektinum far undir WebContent og stovna fíluna `WEB-INF/wsdl/heldinVeitari.wsdl`. Kopiera alt frá wsdl-skabelóni til ný-stovnaðu WSDL-fíluna. 
+Í Eclipse-prosjektinum far undir WebContent og stovna fíluna `WebContent/wsdl/heldinVeitari.wsdl`. Kopiera alt frá wsdl-skabelóni til ný-stovnaðu WSDL-fíluna. 
 
 ## Áset veitara-navn í WSDL-fílu
 
