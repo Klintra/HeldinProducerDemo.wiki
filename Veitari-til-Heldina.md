@@ -203,6 +203,38 @@ WSDL-kodan at kopiera:
 			</output>
 		</operation>
 
+## Knýta Apache CXF til prosjekt
+
+Áðrenn vit fara at framleiða Java-kodu frá WSDL-fíluni, er neyðugt at knýta CXF til Eclipse-prosjektið.
+
+Høgra-klikk á prosjektið í Eclipse og vel _Properties_.
+
+Leita eftir _Java Build Path_ sum myndin vísur niðanfyri.
+
+![](https://cloud.githubusercontent.com/assets/22275131/25631437/bb06d832-2f70-11e7-9fda-8824a12e6c3f.png)
+
+Vel _Add Library_ og _CXF Runtime_
+
+![](https://cloud.githubusercontent.com/assets/22275131/25642036/8d5494a2-2f97-11e7-92cd-9104b6fa5494.png)
+
+Á næsta skermi er helst neyðugt at stovna eina tilvísing til Apache CXF.
+
+![](https://cloud.githubusercontent.com/assets/22275131/25642088/d6605d5c-2f97-11e7-89a1-c627e433dea4.png)
+
+Trýst á "Configure installed libraries" og vel _Add..._
+
+![](https://cloud.githubusercontent.com/assets/22275131/25642118/19afc93a-2f98-11e7-8c58-cab4c058f06f.png)
+
+Vel faldaran har Apache CXF 3.1.11 er installera og trýst á _Finish_. Á næsta skerminum setur tú flugubein við nýggju tilvísingina til Apache CXF 3.1.11 og trýstur á **Ok**.
+
+![](https://cloud.githubusercontent.com/assets/22275131/25642181/7c12f93a-2f98-11e7-9344-f88b613e3fb1.png)
+
+Vel tilvísingina til _Apache CXF 3.1.11_ og trýst á **Finish**.
+
+Nú skuldi yvirlitið yvir Libraries sæð soleiðis út:
+
+![](https://cloud.githubusercontent.com/assets/22275131/25642266/082243ae-2f99-11e7-8518-6c87c7e4c772.png)
+
 # Framleiða Java-fílur frá WSDL
 
 Út frá kontraktini í WSDL-fíluni kunnu vit nú brúka _wsdl2java_ frá [Apache CXF](http://cxf.apache.org/) at framleiða java-koduna sum er grundarlagið undir SOAP veitaratænastuni.
@@ -290,35 +322,7 @@ Legg merki til navna-mynstri sum verður til navnið hjá funktiónini í Heldin
 * Síðani kemur navni á sjálvari funktiónini
 * Til seinast kemur útgávu-nummari, sum eisini er at finna aftur í WSDL-fíluni.
 
+# Klárgering áðrenn tænastan kann koyra í Tomcat
 
-
-Síðani skulu vit brúka [Apache CXF](http://cxf.apache.org/) at framleiða Java-fílur frá WSDL-fíluni. Framleidda Java-kodan verður grundarlagi undir SOAP veitaratænastuni.
-
-Høgra-klikk á prosjektið í Eclipse og vel _Properties_.
-
-Leita eftir _Java Build Path_ sum myndin vísur niðanfyri.
-
-![](https://cloud.githubusercontent.com/assets/22275131/25631437/bb06d832-2f70-11e7-9fda-8824a12e6c3f.png)
-
-Vel _Add Library_ og _CXF Runtime_
-
-![](https://cloud.githubusercontent.com/assets/22275131/25642036/8d5494a2-2f97-11e7-92cd-9104b6fa5494.png)
-
-Á næsta skermi er helst neyðugt at stovna eina tilvísing til Apache CXF.
-
-![](https://cloud.githubusercontent.com/assets/22275131/25642088/d6605d5c-2f97-11e7-89a1-c627e433dea4.png)
-
-Trýst á "Configure installed libraries" og vel _Add..._
-
-![](https://cloud.githubusercontent.com/assets/22275131/25642118/19afc93a-2f98-11e7-8c58-cab4c058f06f.png)
-
-Vel faldaran har Apache CXF 3.1.11 er installera og trýst á _Finish_. Á næsta skerminum setur tú flugubein við nýggju tilvísingina til Apache CXF 3.1.11 og trýstur á **Ok**.
-
-![](https://cloud.githubusercontent.com/assets/22275131/25642181/7c12f93a-2f98-11e7-9344-f88b613e3fb1.png)
-
-Vel tilvísingina til _Apache CXF 3.1.11_ og trýst á **Finish**.
-
-Nú skuldi yvirlitið yvir Libraries sæð soleiðis út:
-
-![](https://cloud.githubusercontent.com/assets/22275131/25642266/082243ae-2f99-11e7-8518-6c87c7e4c772.png)
+Áðrenn vit kunnu royndarkoyra tænastuna í Tomcat, skulu vit klárgera prosjektið.
 
