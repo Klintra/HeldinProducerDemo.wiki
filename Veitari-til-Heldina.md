@@ -324,5 +324,81 @@ Legg merki til navna-mynstri sum verður til navnið hjá funktiónini í Heldin
 
 # Klárgering áðrenn tænastan kann koyra í Tomcat
 
-Áðrenn vit kunnu royndarkoyra tænastuna í Tomcat, skulu vit klárgera prosjektið.
+Áðrenn vit kunnu royndarkoyra tænastuna í Tomcat, skulu vit fyrst klárgera Tomcat og síðani klárgera tvær konfiguratións-fílur: 
 
+* `web.xml` til konfigurerar Tomcat
+* `cxf-beans.xml` sum konfigurerar CXF
+
+## Tomcat
+
+Opna yvirlitið yvir servara í Eclipse við at trýsta á _Window->Show View->Servers_.
+
+![](https://cloud.githubusercontent.com/assets/22275131/25682511/c8d4bcfc-3058-11e7-820b-37c10b619f76.png)
+
+Trýst á leinkjuna fyri at stovna nýggjan servara.
+
+![](https://cloud.githubusercontent.com/assets/22275131/25682672/483b828c-3059-11e7-8b4f-9e5c41278828.png)
+
+Vel Tomcat 7 og trýst á *Next*.
+
+![](https://cloud.githubusercontent.com/assets/22275131/25682652/3bd6f292-3059-11e7-917f-a9f3573e96af.png)
+
+Peika á faldaran har Apache Tomcat 7 er installera og trýst á *Finish*.
+
+## web.xml
+
+Høgra-klikk á prosjektið, og trýst á _Java EE Tools -> Generate Deployment Descriptor Stub_: 
+
+![](https://cloud.githubusercontent.com/assets/22275131/25625919/21d0010a-2f5e-11e7-90c0-304456f0b844.png)
+
+Kopiera koduna niðanfyri inn í web.xml fíluna sum er at finna í faldaranum _WebContent/WEB-INF_:
+
+	<?xml version="1.0" encoding="UTF-8"?>
+	<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://java.sun.com/xml/ns/javaee" xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_3_0.xsd" version="3.0">
+	  <display-name>HeldinProducerDemo</display-name>
+	  <welcome-file-list>
+		<welcome-file>index.html</welcome-file>
+		<welcome-file>index.htm</welcome-file>
+		<welcome-file>index.jsp</welcome-file>
+		<welcome-file>default.html</welcome-file>
+		<welcome-file>default.htm</welcome-file>
+		<welcome-file>default.jsp</welcome-file>
+	  </welcome-file-list>
+	  <servlet>
+		<servlet-name>CXFServlet</servlet-name>
+		<servlet-class>
+			org.apache.cxf.transport.servlet.CXFServlet
+		</servlet-class>
+		<init-param>
+		  <param-name>config-location</param-name>
+		  <param-value>/WEB-INF/cxf-beans.xml</param-value>    
+		</init-param>
+		<load-on-startup>1</load-on-startup>
+	  </servlet>
+	 
+	  <servlet-mapping>
+		<servlet-name>CXFServlet</servlet-name>
+		<url-pattern>/services/*</url-pattern>
+	  </servlet-mapping>
+	</web-app>
+
+# cxf-beans.xml
+
+Stovna fíluna cxf-beans.xml í faldaran _WebContent/WEB-INF_ og kopiera koduna niðanfyri inn í fíluna:
+
+	<?xml version="1.0" encoding="UTF-8"?>
+	<beans xmlns="http://www.springframework.org/schema/beans"
+		xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:jaxws="http://cxf.apache.org/jaxws"
+		xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.5.xsd http://cxf.apache.org/jaxws http://cxf.apache.org/schemas/jaxws.xsd">
+		<import resource="classpath:META-INF/cxf/cxf.xml" />
+		<!-- import resource="classpath:META-INF/cxf/cxf-extension-soap.xml" / -->
+		<import resource="classpath:META-INF/cxf/cxf-servlet.xml" />
+		<jaxws:endpoint xmlns:tns="http://kli-util-v1.x-road.eu/producer"
+			id="heldinporttype" implementor="eu.x_road.kli_util_v1.producer.HeldinProducerPortImpl"
+			wsdlLocation="wsdl/heldinVeitari.wsdl" endpointName="tns:HeldinProducerPort"
+			serviceName="tns:HeldinProducerSoapService" address="/HeldinProducer">
+			<jaxws:features>
+				<bean class="org.apache.cxf.feature.LoggingFeature" />
+			</jaxws:features>
+		</jaxws:endpoint>
+	</beans>
