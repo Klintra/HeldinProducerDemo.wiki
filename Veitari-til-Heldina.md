@@ -441,3 +441,14 @@ Stovna nú ein nýggjan SOAP fyrispurning við at dupult-klikkja á "AddNumbers-
 Úrslitið skuldi verið sum á myndini niðanfyri:
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25683119/0a07b10a-305b-11e7-9d07-182c9da2d91b.png)
+
+# Kalla tænastu frá Heldini
+
+Næsta stigið er at koyra tænastuna soleiðis at vit kunnu kalla hana frá Heldini.
+
+Til hetta krevst at tænastan koyrir á einari maskinu sum kann kallast frá trygdarambætara.
+
+Í slíkum førum kann verða neyðugt at pakka applikatiónina niður í eina _.war_-fílu og koyra hana á einari aðrari maskinu.
+
+Í hesum døminum havi eg innstallera Tomcat á ein servara sum er sjónligur frá trygdarambætaranum.
+
