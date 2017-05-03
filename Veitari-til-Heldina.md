@@ -205,6 +205,20 @@ WSDL-kodan at kopiera:
 
 # Framleiða Java-fílur frá WSDL
 
+Út frá kontraktini í WSDL-fíluni kunnu vit nú brúka _wsdl2java_ frá [Apache CXF](http://cxf.apache.org/) at framleiða java-koduna sum er grundarlagið undir SOAP veitaratænastuni.
+
+>Í hesum døminum gangið eg út frá at Apache CXF er installera í faldaran `c:\tools\apache-cxf-3.1.11\`
+
+Opna commando-promptin og far til rót-faldaran í Eclipse-prosjektinum og koyr fylgjandi kommandi:
+
+    c:\tools\apache-cxf-3.1.11\bin\wsdl2java.bat -d src -p http://kli-util-v1.x-road.eu/producer=eu.x_road.kli_util_v1.producer -impl -validate -exsh true -dns true -dex true -autoNameResolution -verbose -defaultValues -fe jaxws21 -db jaxb -wv 1.1 WebContent\wsdl\heldinProducerDemo.wsdl
+
+Niðanfyri sæst hvussu úrslitið er á skerminum aftaná at kommandoin er koyrd:
+
+![](https://cloud.githubusercontent.com/assets/22275131/25680948/d41f2454-3052-11e7-82bb-73a03391ff3f.png)
+
+
+
 Síðani skulu vit brúka [Apache CXF](http://cxf.apache.org/) at framleiða Java-fílur frá WSDL-fíluni. Framleidda Java-kodan verður grundarlagi undir SOAP veitaratænastuni.
 
 Høgra-klikk á prosjektið í Eclipse og vel _Properties_.
@@ -235,5 +249,3 @@ Nú skuldi yvirlitið yvir Libraries sæð soleiðis út:
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25642266/082243ae-2f99-11e7-8518-6c87c7e4c772.png)
 
-
-![](https://cloud.githubusercontent.com/assets/22275131/25642347/8460875a-2f99-11e7-870d-ff9977f3122c.png)
