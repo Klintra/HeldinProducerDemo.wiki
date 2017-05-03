@@ -45,7 +45,7 @@ Dokumentatiónin av X-Road viðmælur at vevtænastan fyrst verður definera í 
 
 Men afturat vanligu WSDL 1.1 spesifikatiónini, so krevur Heldin at nøkur serlig _name space_ og feltir er ásett í WSDL-skjalinum (sí [http://x-road.ee/docs/eng/x-road_service_protocol.pdf](http://x-road.ee/docs/eng/x-road_service_protocol.pdf).
 
-Til hesa gjøgnumgongdina er ein skabelón at finna í fíluni. Skabelónin inniheldur grund-bygnaðin av einum WSDL-skjali sum krevst av einum veitaratænastu. 
+Til hesa gjøgnumgongdina er ein skabelón at finna í fíluni [HeldinProducerDemo/WSDL template/heldinWsdlTemplate.wsdl](HeldinProducerDemo/WSDL template/heldinWsdlTemplate.wsdl). Skabelónin inniheldur grund-bygnaðin av einum WSDL-skjali sum krevst av einum veitaratænastu. 
 
 Í Eclipse-prosjektinum far undir WebContent og stovna fíluna `WebContent/wsdl/heldinVeitari.wsdl`. Kopiera alt frá wsdl-skabelóni til ný-stovnaðu WSDL-fíluna. 
 
