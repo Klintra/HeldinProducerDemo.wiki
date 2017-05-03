@@ -217,6 +217,79 @@ Niðanfyri sæst hvussu úrslitið er á skerminum aftaná at kommandoin er koyr
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25680948/d41f2454-3052-11e7-82bb-73a03391ff3f.png)
 
+Dagfør fílurnar í Eclipse-prosjektinum eftirkanna at kodan sum er framleidd av _wsdl2java_liggur ár røttum stað.
+
+![](https://cloud.githubusercontent.com/assets/22275131/25681122/807d5c8e-3053-11e7-8e78-fc7be18cf303.png)
+
+# Skriva java-koduna til veitaratænastuna
+
+Vit eru nú komin hartil, at klárt er at skriva koduna til funktiónina _addNumbers_.
+
+Men harumframt skulu vit eisini skriva funktiónina _listMethods_, sum Heldin krevur skal lista tær funktiónir sum veitara-tænastan bjóðar frá á Heldini.
+
+## Funktiónin addNumbers
+
+Opna fíluna `eu.x_road.kli_util_v1.producer.HeldinProducerPortImpl` og innset koduna niðanfyri í  staðin fyri koduna sum wsdl2java hevur framleitt fyri funktiónina `addNumbers`:
+
+    public void addNumbers(eu.x_road.kli_util_v1.producer.AddNumbers.Request request, java.lang.String consumer, 
+		java.lang.String producer, java.lang.String userId, java.lang.String id, java.lang.String service, 
+		javax.xml.ws.Holder<eu.x_road.kli_util_v1.producer.AddNumbersResponse.Request> request1, 
+		javax.xml.ws.Holder<eu.x_road.kli_util_v1.producer.AddNumbersResponse.Response> response, 
+		javax.xml.ws.Holder<java.lang.String> consumer1, javax.xml.ws.Holder<java.lang.String> producer1, 
+		javax.xml.ws.Holder<java.lang.String> userId1, javax.xml.ws.Holder<java.lang.String> id1, 
+		javax.xml.ws.Holder<java.lang.String> service1) { 
+        LOG.info("Executing operation addNumbers");
+        try {
+        	int firstInteger = request.getFirstInteger().intValue();
+        	int secondInteger = request.getSecondInteger().intValue();
+        	int result = firstInteger + secondInteger;
+        	
+        	eu.x_road.kli_util_v1.producer.AddNumbersResponse.Request request1Value = new eu.x_road.kli_util_v1.producer.AddNumbersResponse.Request();
+            request1Value.setFirstInteger(new java.math.BigInteger(Integer.toString(firstInteger)));
+            request1Value.setSecondInteger(new java.math.BigInteger(Integer.toString(secondInteger)));
+            request1.value = request1Value;
+
+            eu.x_road.kli_util_v1.producer.AddNumbersResponse.Response responseValue = new eu.x_road.kli_util_v1.producer.AddNumbersResponse.Response();
+            responseValue.setResult(new java.math.BigInteger(Integer.toString(result)));
+            response.value = responseValue;
+
+            consumer1.value = consumer;
+            producer1.value = producer;
+            userId1.value = userId;
+            id1.value = id;
+            service1.value = service;
+        } catch (java.lang.Exception ex) {
+            ex.printStackTrace();
+            throw new RuntimeException(ex);
+        }
+    }
+
+Ger síðani tað saman fyri funktiónina `listMethods`.
+
+    public eu.x_road.xsd.x_road.ListMethodsResponse listMethods(java.lang.Object body) { 
+        LOG.info("Executing operation listMethods");
+        System.out.println(body);
+        try {
+            eu.x_road.xsd.x_road.ListMethodsResponse _return = new eu.x_road.xsd.x_road.ListMethodsResponse();
+            eu.x_road.xsd.x_road.ListMethodsResponse.Response _returnResponse = new eu.x_road.xsd.x_road.ListMethodsResponse.Response();
+            java.util.List<java.lang.String> _returnResponseItem = new java.util.ArrayList<java.lang.String>();
+            java.lang.String _returnResponseItemVal1 = "kli-util-v1.addNumbers.v1";
+            _returnResponseItem.add(_returnResponseItemVal1);
+            _returnResponse.getItem().addAll(_returnResponseItem);
+            _return.setResponse(_returnResponse);
+            return _return;
+        } catch (java.lang.Exception ex) {
+            ex.printStackTrace();
+            throw new RuntimeException(ex);
+        }
+    }
+
+Legg merki til navna-mynstri sum verður til navnið hjá funktiónini í Heldini `kli-util-v1.addNumbers.v1`. 
+
+* Fyrsti partur av navninum er navnið á veitaratænastuni, soleiðis sum vit hava kalla hana í Heldini. 
+* Síðani kemur navni á sjálvari funktiónini
+* Til seinast kemur útgávu-nummari, sum eisini er at finna aftur í WSDL-fíluni.
+
 
 
 Síðani skulu vit brúka [Apache CXF](http://cxf.apache.org/) at framleiða Java-fílur frá WSDL-fíluni. Framleidda Java-kodan verður grundarlagi undir SOAP veitaratænastuni.
