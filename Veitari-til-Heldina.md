@@ -24,6 +24,7 @@ Til menningina er brúkt fylgjandi:
 * Eclipse Luna
 * Apache CXF 3.1.11
 * Apache Tomcat 7.0.75
+* SoapUI 5.2.1
 
 Stýriskipanini er Windows 10
 
@@ -402,3 +403,41 @@ Stovna fíluna cxf-beans.xml í faldaran _WebContent/WEB-INF_ og kopiera koduna 
 			</jaxws:features>
 		</jaxws:endpoint>
 	</beans>
+
+# Royndarkoyra tænastu
+
+Nú er klárt at royndarkoyra tænastuna í Tomcat.
+
+* Høgraklikk á prosjektið í Eclipse og vel _Run As -> Run on Server_
+* Vel Tomcat í yvirlitnum
+* Trýst á *Finish*
+
+Tá servarin koyrir, opna so síðuna
+
+    http://localhost:8080/HeldinVeitari/services
+
+Hetta skuldu nú víst:
+
+![](https://cloud.githubusercontent.com/assets/22275131/25682825/e788991a-3059-11e7-96da-c95f873dd9c7.png)
+
+WSDL fílan er at finna á http://localhost:8080/HeldinVeitari/services/HeldinProducer?wsdl
+
+# Kalla tænastuna lokalt
+
+Nú er møguligt kalla tænastuna frá t.d. [SoapUI OpenSource](https://www.soapui.org/downloads/soapui.html)
+
+Opna SoapUI og vel "File->New SOAP Project"
+
+Gev prosjektinum eitt navn og skriva addressuna á WSDL-fíluni í feltið "Initial WSDL"
+
+![](https://cloud.githubusercontent.com/assets/22275131/25682986/8ade9c72-305a-11e7-9730-e4b17604f4b4.png)
+
+Stovna nú ein nýggjan SOAP fyrispurning við at dupult-klikkja á "AddNumbers->Request1" sum víst niðanfyri:
+
+![](https://cloud.githubusercontent.com/assets/22275131/25683070/df1e5246-305a-11e7-826c-ab83e770675a.png)
+
+Í løtuni er líkamikið hvat vit skriva í headaran, men skriva tvey tøl í parametur-feltini, og kalla SOAP-tænastuna við at trýsta á grøna pílin.
+
+Úrslitið skuldi verið sum á myndini niðanfyri:
+
+![](https://cloud.githubusercontent.com/assets/22275131/25683119/0a07b10a-305b-11e7-9d07-182c9da2d91b.png)
