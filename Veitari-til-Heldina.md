@@ -332,7 +332,7 @@ Legg merki til navna-mynstri sum verður til navnið hjá funktiónini í Heldin
 
 ## Tomcat
 
-Opna yvirlitið yvir servara í Eclipse við at trýsta á _Window->Show View->Servers_.
+Opna yvirlitið yvir servara í Eclipse við at trýsta á "Window->Show View->Servers".
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25682511/c8d4bcfc-3058-11e7-820b-37c10b619f76.png)
 
@@ -348,7 +348,7 @@ Peika á faldaran har Apache Tomcat 7 er installera og trýst á *Finish*.
 
 ## web.xml
 
-Høgra-klikk á prosjektið, og trýst á _Java EE Tools -> Generate Deployment Descriptor Stub_: 
+Høgra-klikk á prosjektið, og trýst á "Java EE Tools -> Generate Deployment Descriptor Stub": 
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25625919/21d0010a-2f5e-11e7-90c0-304456f0b844.png)
 
@@ -408,7 +408,7 @@ Stovna fíluna cxf-beans.xml í faldaran _WebContent/WEB-INF_ og kopiera koduna 
 
 Nú er klárt at royndarkoyra tænastuna í Tomcat.
 
-* Høgraklikk á prosjektið í Eclipse og vel _Run As -> Run on Server_
+* Høgraklikk á prosjektið í Eclipse og vel "Run As -> Run on Server"
 * Vel Tomcat í yvirlitnum
 * Trýst á *Finish*
 
