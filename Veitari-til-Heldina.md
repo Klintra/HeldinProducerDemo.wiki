@@ -500,4 +500,4 @@ Stovna aftur ein addNumbers-request, men minst til at rætta URL'in soleiðis at
 
 Dømi niðanfyri vísur fyrispurning og svar, av einum kallið yvir Heldina:
 
-![](https://cloud.githubusercontent.com/assets/22275131/25683920/bca19026-305e-11e7-869f-38ed9167b85f.png)
+![](https://cloud.githubusercontent.com/assets/22275131/25712152/21b72ccc-30f1-11e7-81fa-af4f98c331f9.png)
