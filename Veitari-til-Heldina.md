@@ -1,24 +1,26 @@
-Niðanfyri verður gjøgnumgingið eitt einfalt dømi av einum Java-veitara til Heldina.
+Niðanfyri verður eitt einfalt _Java_-dømi gjøgnumgingið, sum vísur hvussu ein veitaratænasta kann mennast til Heldina.
 
-Ætlanin er at menna eina einfalda web-tænastu `addNumbers(a,b)` sum svarar við úrslitinum `a+b`.
+Málið er at menna ein web-tænastu við funktiónini `addNumbers(a,b)` sum svarar við úrslitinum `a+b`.
 
 Gjøgnumgongdin byggur á tilfarið frá Java-workshoppini um Heldina, men útgreinar nærri hvørji stig eru neyðugt fyri at fáa ment ein veitara.
 
 # Karmar
 
-Áðrenn tað er møguligt at kalla ein veitari umvegis Heldina, so er fylgjandi neyðugt at fingið skrásett og góðkent íbinding av veitara í einum trygdarambætara.
+Áðrenn tað er møguligt at kalla ein veitari umvegis Heldina, so er neyðugt at fáa skrásett og góðkent íbinding av vevtænastuveitara í trygdarambætaranum.
 
-Vegleiðingar viðvíkandi hesum eru at finna á síðuni http://www.talgildu.fo/heldin/heldin/
+Vegleiðingar hesum viðvíkandi eru at finna á síðuni http://www.talgildu.fo/heldin/heldin/
 
-Í samband við hetta dømi er ein veitari við navninum `kli-util-v1` skrásettur í test-trygdarambætaranum hjá Klintra. Tá skrásetingin er góðkend sæst hetta í umsitingarskipanini hjá trygdarambætaranum. 
+Í samband við hetta dømi havi eg skrásett og fingið góðkent ein veitari við navninum `kli-util-v1` skrásettur í test-trygdarambætaranum hjá Klintra. Tá skrásetingin er góðkend sæst hetta í umsitingarskipanini hjá trygdarambætaranum. 
 
-Loggað á umsitingina av trygdarambætaranum og í valmyndini velur tú "Databases/Registries". Nú sæst eitt yvirlit yvir skrásettar vevtænastuveitarar. Um veitarin ikki var góðkendur, so hevði veitara-navnið verið litað reytt.
+Fyri at síggja hvussu skrásetingin sæst í trygdarambætaranum, so havi eg niðanfyri loggað á umsitinginasíðuna hjá trygdarambætaranum. Í valmyndini havi eg valt "Databases/Registries". 
+
+Nú sæst eitt yvirlit yvir skrásettar vevtænastuveitarar. Um veitarin ikki var góðkendur, so hevði veitara-navnið verið litað reytt.
  
 ![](https://cloud.githubusercontent.com/assets/22275131/25604326/e39d1040-2f02-11e7-883d-755dfe8d4145.png)
 
 # Umhvørvi
 
-Til menningina er brúkt fylgjandi:
+Til menningina brúki eg fylgjandi amboð á eini Windows 10 farteldu:
 
 * Java 1.8.101
 * Eclipse Luna
@@ -26,7 +28,9 @@ Til menningina er brúkt fylgjandi:
 * Apache Tomcat 7.0.75
 * SoapUI 5.2.1
 
-Stýriskipanini er Windows 10
+Harumframt havi eg havt ein servara tøkan, sum er atkomiligur frá trygdarambætaranum. Tað er her eg má koyra vevtænastuna soleiðis at hon kann røkkast av trygdarambætaranum.
+
+Um og hvussu hetta er neyðygt, avhongur í hvørjum einstøkum førum av hvar trygdarambætarin er installeraður.
 
 # Stovnað prosjekt
 
