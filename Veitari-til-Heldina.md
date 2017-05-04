@@ -20,7 +20,7 @@ Nú sæst eitt yvirlit yvir skrásettar vevtænastuveitarar. Um veitarin ikki va
 
 # Umhvørvi
 
-Til menningina brúki eg fylgjandi amboð á eini Windows 10 farteldu:
+Til menningina er brúkt fylgjandi amboð og umhvørvi á eini Windows 10 farteldu:
 
 * Java 1.8.101
 * Eclipse Luna
@@ -34,7 +34,7 @@ Um og hvussu hetta er neyðygt, avhongur í hvørjum einstøkum førum av hvar t
 
 # Stovnað prosjekt
 
-Tendra Eclipse og stovna eitt nýtt prosjekt. Í valmyndini velur tú "File->New->Dynamic Web Project"
+Tendra Eclipse og stovna eitt nýtt prosjekt. Í valmyndini velur tú "File->New->Dynamic Web Project".
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25605885/4e7d9b18-2f0e-11e7-8848-f8d54c1962f9.png)
 
@@ -45,13 +45,15 @@ Tendra Eclipse og stovna eitt nýtt prosjekt. Í valmyndini velur tú "File->New
 
 # Stovna WSDL-fílu
 
-Dokumentatiónin av X-Road viðmælur at vevtænastan fyrst verður definera í WSDL-skjalinum. Hetta verður eisini nevnt [Contract-First](http://docs.spring.io/spring-ws/sites/1.5/reference/html/why-contract-first.html). 
+Dokumentatiónin av X-Road viðmælur at vevtænastan fyrst verður definera í WSDL-skjalinum. Eisini nevnt [Contract-First](http://docs.spring.io/spring-ws/sites/1.5/reference/html/why-contract-first.html). 
 
-Men afturat vanligu WSDL 1.1 spesifikatiónini, so krevur Heldin at nøkur serlig _name space_ og feltir er ásett í WSDL-skjalinum (sí [http://x-road.ee/docs/eng/x-road_service_protocol.pdf](http://x-road.ee/docs/eng/x-road_service_protocol.pdf).
+Afturat vanligu WSDL 1.1 spesifikatiónini, so krevur Heldin at nøkur serlig _name space_ og feltir sum eru ásett í WSDL-skjalinum (sí [http://x-road.ee/docs/eng/x-road_service_protocol.pdf](http://x-road.ee/docs/eng/x-road_service_protocol.pdf).
 
-Til hesa gjøgnumgongdina er ein skabelón at finna í fíluni [https://github.com/Klintra/HeldinProducerDemo/blob/master/WSDL%20template/heldinWsdlTemplate.wsdl](https://github.com/Klintra/HeldinProducerDemo/blob/master/WSDL%20template/heldinWsdlTemplate.wsdl).
+Ein skablón er at finna á fylgjandi skabelón: https://github.com/Klintra/HeldinProducerDemo/blob/master/WSDL%20template/heldinWsdlTemplate.wsdl](https://github.com/Klintra/HeldinProducerDemo/blob/master/WSDL%20template/heldinWsdlTemplate.wsdl).
 
-Kopiera alt frá wsdl-skabelóni til ný-stovnaðu WSDL-fíluna. 
+Kopiera alt innihaldið frá wsdl-skabelóni til ný-stovnaðu WSDL-fíluna. 
+
+WSDL-fílan skal nú tillagast til vevtænastu-veitaran og funktiónin configurerast við funktiónini `addNumbers`.
 
 ## Áset veitara-navn í WSDL-fílu
 
@@ -67,7 +69,7 @@ Brúka "Find/Replace" í Eclipse og broyt `<!--PRODUCER-->` til `kli-util-v1`. H
 
 ## Tillaga WSDL-fílu, schema
 
-Fyrsta broytingin í WSDL-fíluni er at áseta schema-broytingar til `request` og `response` elementini.
+Næsta broytingin í WSDL-fíluni er at áseta schema-broytingar til `request` og `response` elementini.
 
 XML-kodan niðanfyri vísur WSDL-elementini fyri `addNumbers` og `addNumbersResponse`.
 
@@ -143,7 +145,7 @@ WSDL-kodan at kopiera:
 
 ## Tillaga WSDL-fílu, messages
 
-Síðani skulu message-elementini kopierast inn í WSDL-fíluna har tað stendur _Insert implementation specific messages_:
+Næst skulu `message`-elementini kopierast inn í WSDL-fíluna har tað stendur _Insert implementation specific messages_:
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25628038/0e7dd2f6-2f65-11e7-82c8-7257a795ed20.png)
 
@@ -160,11 +162,11 @@ WSDL-kodan at kopiera:
 
 Undir `portType` í WSDL-skjalinum skal nú definerast operatiónin `addNumbers`.
 
-Kopiera WSDL-koduna niðnafyri inn har sum tað stendur _insert implementation specific operations_
+Kopiera WSDL-koduna niðanfyri inn har sum tað stendur _insert implementation specific operations_.
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25628147/7c7fec12-2f65-11e7-9a38-345cadfee002.png)
 
-WSDL-kodan at kopiera:
+WSDL-koda at kopiera:
 
 		<operation name="addNumbers">
 			<documentation><xrd:title>addNumbers</xrd:title></documentation>
@@ -174,7 +176,7 @@ WSDL-kodan at kopiera:
 
 ## Tillaga WSDL-fílu, binding/operation
 
-Til seinast skal operatiónin eisini skrásetast sum ein _SOAP_-tænasta í WSDL-skjalinum.
+Til seinast skal operatiónin `addNumbers` eisini skrásetast sum ein _SOAP_-tænasta í WSDL-skjalinum.
 
 Kopiera koduna niðanfyri inn í WSDL-fíluna har tað stendur _Insert implementation specific binding_.
 
@@ -230,11 +232,11 @@ Trýst á "Configure installed libraries" og vel "Add...".
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25642118/19afc93a-2f98-11e7-8c58-cab4c058f06f.png)
 
-Vel faldaran har Apache CXF 3.1.11 er installera og trýst á "Finish". Á næsta skerminum setur tú flugubein við nýggju tilvísingina til Apache CXF 3.1.11 og trýstur á **Ok**.
+Vel faldaran har _Apache CXF 3.1.11_ er installera og trýst á "Finish". Á næsta skerminum setur tú flugubein við nýggju tilvísingina til _Apache CXF 3.1.11_ og trýstur á "Ok".
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25642181/7c12f93a-2f98-11e7-9344-f88b613e3fb1.png)
 
-Vel tilvísingina til "Apache CXF 3.1.11" og trýst á **Finish**.
+Vel tilvísingina til "Apache CXF 3.1.11" og trýst á "Finish".
 
 Nú skuldi yvirlitið yvir Libraries sæð soleiðis út:
 
@@ -242,11 +244,11 @@ Nú skuldi yvirlitið yvir Libraries sæð soleiðis út:
 
 # Framleiða Java-fílur frá WSDL
 
-Út frá kontraktini í WSDL-fíluni kunnu vit nú brúka _wsdl2java_ frá [Apache CXF](http://cxf.apache.org/) at framleiða java-koduna sum er grundarlagið undir SOAP veitaratænastuni.
+Út frá kontraktini í WSDL-fíluni kunnu vit nú brúka _wsdl2java_ frá [Apache CXF](http://cxf.apache.org/) at framleiða java-koduna, sum verður grundarlagið undir SOAP veitaratænastuni.
 
 >Í hesum døminum gangið eg út frá at Apache CXF er installera í faldaran `c:\tools\apache-cxf-3.1.11\`
 
-Opna commando-promptin og far til rót-faldaran í Eclipse-prosjektinum og koyr fylgjandi kommandi:
+Opna Windows cmd-promptin og far til rót-faldaran í Eclipse-prosjektinum og koyr fylgjandi kommandi:
 
     c:\tools\apache-cxf-3.1.11\bin\wsdl2java.bat -d src -p http://kli-util-v1.x-road.eu/producer=eu.x_road.kli_util_v1.producer -impl -validate -exsh true -dns true -dex true -autoNameResolution -verbose -defaultValues -fe jaxws21 -db jaxb -wv 1.1 WebContent\wsdl\heldinProducerDemo.wsdl
 
@@ -254,7 +256,7 @@ Niðanfyri sæst hvussu úrslitið er á skerminum aftaná at kommandoin er koyr
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25680948/d41f2454-3052-11e7-82bb-73a03391ff3f.png)
 
-Dagfør fílurnar í Eclipse-prosjektinum eftirkanna at kodan sum er framleidd av _wsdl2java_liggur ár røttum stað.
+Dagfør fílurnar í Eclipse-prosjektinum eftirkanna at framleidda kodan liggur á røttum stað.
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25681122/807d5c8e-3053-11e7-8e78-fc7be18cf303.png)
 
@@ -262,11 +264,11 @@ Dagfør fílurnar í Eclipse-prosjektinum eftirkanna at kodan sum er framleidd a
 
 Vit eru nú komin hartil, at klárt er at skriva koduna til funktiónina `addNumbers`.
 
-Men harumframt skulu vit eisini skriva funktiónina `listMethods`, sum Heldin krevur skal lista tær funktiónir sum veitara-tænastan bjóðar frá á Heldini.
+Harumframt skulu vit eisini skriva funktiónina `listMethods`, sum Heldin krevur skal lista tær funktiónir sum veitara-tænastan skal bjóða fram á Heldini.
 
 ## Funktiónin addNumbers
 
-Opna fíluna `eu.x_road.kli_util_v1.producer.HeldinProducerPortImpl` og innset koduna niðanfyri í  staðin fyri koduna sum wsdl2java hevur framleitt fyri funktiónina `addNumbers`:
+Opna fíluna `eu.x_road.kli_util_v1.producer.HeldinProducerPortImpl` og innset koduna niðanfyri í  staðin fyri koduna sum _wsdl2java_ hevur framleitt til funktiónina `addNumbers`:
 
     public void addNumbers(eu.x_road.kli_util_v1.producer.AddNumbers.Request request, java.lang.String consumer, 
 		java.lang.String producer, java.lang.String userId, java.lang.String id, java.lang.String service, 
@@ -327,9 +329,11 @@ Legg merki til navna-mynstri sum verður til navnið hjá funktiónini í Heldin
 * Síðani kemur navni á sjálvari funktiónini
 * Til seinast kemur útgávu-nummari, sum eisini er at finna aftur í WSDL-fíluni.
 
+Harumframt sæst í `addNumbers` hvussu virðini í `request`-headaranum verður kopiera til `response`-headaran.
+
 # Klárgering áðrenn tænastan kann koyra í Tomcat
 
-Áðrenn vit kunnu royndarkoyra tænastuna í Tomcat, skulu vit fyrst klárgera Tomcat og síðani klárgera tvær konfiguratións-fílur: 
+Áðrenn vit kunnu royndarkoyra tænastuna í Tomcat, skulu vit fyrst klárgera Tomcat, og síðani klárgera tvær konfiguratións-fílur: 
 
 * `web.xml` til konfigurerar Tomcat
 * `cxf-beans.xml` sum konfigurerar CXF
@@ -344,11 +348,11 @@ Trýst á leinkjuna fyri at stovna nýggjan servara.
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25682672/483b828c-3059-11e7-8b4f-9e5c41278828.png)
 
-Vel Tomcat 7 og trýst á *Next*.
+Vel Tomcat 7 og trýst á "Next".
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25682652/3bd6f292-3059-11e7-917f-a9f3573e96af.png)
 
-Peika á faldaran har Apache Tomcat 7 er installera og trýst á *Finish*.
+Peika á faldaran har Apache Tomcat 7 er installera og trýst á "Finish".
 
 ## web.xml
 
@@ -414,7 +418,7 @@ Nú er klárt at royndarkoyra tænastuna í Tomcat.
 
 * Høgraklikk á prosjektið í Eclipse og vel "Run As -> Run on Server"
 * Vel Tomcat í yvirlitnum
-* Trýst á *Finish*
+* Trýst á "Finish"
 
 Tá servarin koyrir, opna so síðuna
 
@@ -432,7 +436,7 @@ Nú er møguligt kalla tænastuna frá t.d. [SoapUI OpenSource](https://www.soap
 
 Opna SoapUI og vel "File->New SOAP Project"
 
-Gev prosjektinum eitt navn og skriva addressuna á WSDL-fíluni í feltið "Initial WSDL"
+Gev prosjektinum eitt navn og skriva addressuna á WSDL-fíluni í feltið "Initial WSDL".
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25682986/8ade9c72-305a-11e7-9730-e4b17604f4b4.png)
 
@@ -440,7 +444,7 @@ Stovna nú ein nýggjan SOAP fyrispurning við at dupult-klikkja á "AddNumbers-
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25683070/df1e5246-305a-11e7-826c-ab83e770675a.png)
 
-Í løtuni er líkamikið hvat vit skriva í headaran, men skriva tvey tøl í parametur-feltini, og kalla SOAP-tænastuna við at trýsta á grøna pílin.
+Í løtuni er líkamikið hvat vit skriva í headaran, men skriva tvey tøl í parametur-feltini hjá `addNumbers`, og kalla SOAP-tænastuna við at trýsta á grøna pílin.
 
 Úrslitið skuldi verið sum á myndini niðanfyri:
 
@@ -454,9 +458,9 @@ Til hetta krevst at tænastan koyrir á einari maskinu sum kann kallast frá try
 
 Í slíkum førum kann verða neyðugt at pakka applikatiónina niður í eina `.war`-fílu og koyra hana á einari aðrari maskinu.
 
-Í hesum døminum havi eg innstallera Tomcat á ein servara sum er sjónligur frá trygdarambætaranum.
+Í hesum døminum havi eg innstallera Tomcat á ein servara sum er atkomiligur frá trygdarambætaranum.
 
-Ovast í skjalinum nevndu vit skrásetingina av einum góðkendum vevtænastuveitara í trygdarambætaranum.
+Fremst í hesi vegleiðing nevndu vit skrásetingina av einum góðkendum vevtænastuveitara í trygdarambætaranum.
 
 Loggað aftur á  umsitingina av trygdarambætaranum og í valmyndini velur tú "Databases/Registries". Vel trygdarambætaran (í mínum føri `kli-util-v1`) sum skal verða brúkari av vev-tænastuni, og trýst á "Adapter Settings".
 
@@ -466,7 +470,7 @@ Loggað aftur á  umsitingina av trygdarambætaranum og í valmyndini velur tú 
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25683350/11276cd6-305c-11e7-8256-04ec7f21d880.png)
 
-Tá hetta er gjørt trýstur tú á *Save* og vendur aftur til yvirlitið "Databases".
+Tá hetta er gjørt trýstur tú á "Save" og vendur aftur til yvirlitið "Databases".
 
 Fyri at geva tær sjálvum atgongd at kalla tænastuna er neyðugt við uppseting í "Access Rights".
 
@@ -486,14 +490,14 @@ Far aftur til SoapUI og vel "File->New SOAP Project".
 
 Í mínum førum skal eg nú peika til fylgjandi URL fyri at lesa WSDL-fíluna:
 
-     http://kli-ss/cgi-bin/uriproxy?producer=kli-util-v1
+     http://trygdarambætari/cgi-bin/uriproxy?producer=kli-util-v1
 
-> kli-ss peikar á trygdarambætaran sum er brúkari av vevtænastuni.
+> Í hesum førinum er `trygdarambætari` navnið ella ip-addressan á trygdarambætaranum sum er brúkari av vevtænastuni.
 
 Stovna aftur ein addNumbers-request, men minst til at rætta URL'in soleiðis at hann peikar á "/cgi-bin/consumer_proxy" á trygdarambætara sum er vevtænastu-brúkari. Í mínum føri er URL'urin:
 
-    http://kli-ss/cgi-bin/consumer_proxy
+    http://trygdarambætari/cgi-bin/consumer_proxy
 
-Dømi niðanfyr vísur fyrispurning og svar, av einum kallið yvir Heldina:
+Dømi niðanfyri vísur fyrispurning og svar, av einum kallið yvir Heldina:
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25683920/bca19026-305e-11e7-869f-38ed9167b85f.png)
