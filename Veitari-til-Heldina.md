@@ -454,7 +454,7 @@ Til hetta krevst at tænastan koyrir á einari maskinu sum kann kallast frá try
 
 Ovast í skjalinum nevndu vit skrásetingina av einum góðkendum vevtænastuveitara í trygdarambætaranum.
 
-Loggað aftur á  umsitingina av trygdarambætaranum og í valmyndini velur tú "Databases/Registries". Vel trygdarambætaran (í mínum føri kli-util-v1) sum skal verða brúkari av vev-tænastuni, og trýst á "Adapter Settings".
+Loggað aftur á  umsitingina av trygdarambætaranum og í valmyndini velur tú "Databases/Registries". Vel trygdarambætaran (í mínum føri `kli-util-v1`) sum skal verða brúkari av vev-tænastuni, og trýst á "Adapter Settings".
 
 > Í mínum føri brúki eg sama trygdarambætara sum brúkara
 
