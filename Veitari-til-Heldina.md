@@ -57,20 +57,20 @@ Hetta er á øllum teimum støðum har tað í skabelónini stendur `<!--PRODUCE
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25626827/071f56be-2f61-11e7-9acd-a8d6e01729e1.png)
 
-Brúka _Find/Replace_ í Eclipse og broyt `<!--PRODUCER-->` til `kli-util-v1`. Hetta skal viðføra 5 rættingar í WSDL-skjalinum. 
+Brúka "Find/Replace" í Eclipse og broyt `<!--PRODUCER-->` til `kli-util-v1`. Hetta skal viðføra 5 rættingar í WSDL-skjalinum. 
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25626906/43d87ec8-2f61-11e7-9638-ac9bb168022b.png)
 
 ## Tillaga WSDL-fílu, schema
 
-Fyrsta broytingin í WSDL-fíluni er at áseta schema-broytingar til _request_ og _response_ elementini.
+Fyrsta broytingin í WSDL-fíluni er at áseta schema-broytingar til `request` og `response` elementini.
 
-XML-kodan niðanfyri vísur WSDL-elementini fyri _addNumbers_ og _addNumbersResponse_.
+XML-kodan niðanfyri vísur WSDL-elementini fyri `addNumbers` og `addNumbersResponse`.
 
 Legg merki til:
 
 * `xrd:title` feltini, sum eru frá x-road namespace'inum.
-* _Request_-parametrarnir verða endurtiknir í _addNumbersResponse_ definitiónini.
+* `Request`-parametrarnir verða endurtiknir í `addNumbersResponse` definitiónini.
 
 Kopiera WSDL-koduna niðanfyri inn í WSDL-fíluna har tað stendur _Insert implementation specific schema_:
 
@@ -154,7 +154,7 @@ WSDL-kodan at kopiera:
 
 ## Tillaga WSDL-fílu, portType/operation
 
-Undir _portType_ í WSDL-skjalinum skal nú definerast operatiónin _addNumbers_.
+Undir `portType` í WSDL-skjalinum skal nú definerast operatiónin `addNumbers`.
 
 Kopiera WSDL-koduna niðnafyri inn har sum tað stendur _insert implementation specific operations_
 
@@ -177,7 +177,7 @@ Kopiera koduna niðanfyri inn í WSDL-fíluna har tað stendur _Insert implement
 Legg merki til:
 
 * Serliga `xrd:version` felti
-* Definitiónina av _header_-feltinum í bæði _input_ og _output_ pørtunum.
+* Definitiónina av `header`-feltinum í bæði `input` og `output` pørtunum.
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25631154/d357fef8-2f6f-11e7-8b02-3dc800369bbc.png)
 
@@ -208,13 +208,13 @@ WSDL-kodan at kopiera:
 
 Áðrenn vit fara at framleiða Java-kodu frá WSDL-fíluni, er neyðugt at knýta CXF til Eclipse-prosjektið.
 
-Høgra-klikk á prosjektið í Eclipse og vel _Properties_.
+Høgra-klikk á prosjektið í Eclipse og vel "Properties".
 
-Leita eftir _Java Build Path_ sum myndin vísur niðanfyri.
+Leita eftir "Java Build Path" sum myndin vísur niðanfyri.
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25631437/bb06d832-2f70-11e7-9fda-8824a12e6c3f.png)
 
-Vel _Add Library_ og _CXF Runtime_
+Vel "Add Library" og "CXF Runtime".
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25642036/8d5494a2-2f97-11e7-92cd-9104b6fa5494.png)
 
@@ -222,15 +222,15 @@ Vel _Add Library_ og _CXF Runtime_
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25642088/d6605d5c-2f97-11e7-89a1-c627e433dea4.png)
 
-Trýst á "Configure installed libraries" og vel _Add..._
+Trýst á "Configure installed libraries" og vel "Add...".
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25642118/19afc93a-2f98-11e7-8c58-cab4c058f06f.png)
 
-Vel faldaran har Apache CXF 3.1.11 er installera og trýst á _Finish_. Á næsta skerminum setur tú flugubein við nýggju tilvísingina til Apache CXF 3.1.11 og trýstur á **Ok**.
+Vel faldaran har Apache CXF 3.1.11 er installera og trýst á "Finish". Á næsta skerminum setur tú flugubein við nýggju tilvísingina til Apache CXF 3.1.11 og trýstur á **Ok**.
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25642181/7c12f93a-2f98-11e7-9344-f88b613e3fb1.png)
 
-Vel tilvísingina til _Apache CXF 3.1.11_ og trýst á **Finish**.
+Vel tilvísingina til "Apache CXF 3.1.11" og trýst á **Finish**.
 
 Nú skuldi yvirlitið yvir Libraries sæð soleiðis út:
 
@@ -256,9 +256,9 @@ Dagfør fílurnar í Eclipse-prosjektinum eftirkanna at kodan sum er framleidd a
 
 # Skriva java-koduna til veitaratænastuna
 
-Vit eru nú komin hartil, at klárt er at skriva koduna til funktiónina _addNumbers_.
+Vit eru nú komin hartil, at klárt er at skriva koduna til funktiónina `addNumbers`.
 
-Men harumframt skulu vit eisini skriva funktiónina _listMethods_, sum Heldin krevur skal lista tær funktiónir sum veitara-tænastan bjóðar frá á Heldini.
+Men harumframt skulu vit eisini skriva funktiónina `listMethods`, sum Heldin krevur skal lista tær funktiónir sum veitara-tænastan bjóðar frá á Heldini.
 
 ## Funktiónin addNumbers
 
@@ -352,7 +352,7 @@ Høgra-klikk á prosjektið, og trýst á "Java EE Tools -> Generate Deployment 
 
 ![](https://cloud.githubusercontent.com/assets/22275131/25625919/21d0010a-2f5e-11e7-90c0-304456f0b844.png)
 
-Kopiera koduna niðanfyri inn í web.xml fíluna sum er at finna í faldaranum _WebContent/WEB-INF_:
+Kopiera koduna niðanfyri inn í web.xml fíluna sum er at finna í faldaranum "WebContent/WEB-INF":
 
 	<?xml version="1.0" encoding="UTF-8"?>
 	<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://java.sun.com/xml/ns/javaee" xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_3_0.xsd" version="3.0">
@@ -385,7 +385,7 @@ Kopiera koduna niðanfyri inn í web.xml fíluna sum er at finna í faldaranum _
 
 # cxf-beans.xml
 
-Stovna fíluna cxf-beans.xml í faldaran _WebContent/WEB-INF_ og kopiera koduna niðanfyri inn í fíluna:
+Stovna fíluna cxf-beans.xml í faldaran "WebContent/WEB-INF" og kopiera koduna niðanfyri inn í fíluna:
 
 	<?xml version="1.0" encoding="UTF-8"?>
 	<beans xmlns="http://www.springframework.org/schema/beans"
@@ -448,7 +448,7 @@ Næsta stigið er at koyra tænastuna soleiðis at vit kunnu kalla hana frá Hel
 
 Til hetta krevst at tænastan koyrir á einari maskinu sum kann kallast frá trygdarambætara.
 
-Í slíkum førum kann verða neyðugt at pakka applikatiónina niður í eina _.war_-fílu og koyra hana á einari aðrari maskinu.
+Í slíkum førum kann verða neyðugt at pakka applikatiónina niður í eina `.war`-fílu og koyra hana á einari aðrari maskinu.
 
 Í hesum døminum havi eg innstallera Tomcat á ein servara sum er sjónligur frá trygdarambætaranum.
 
