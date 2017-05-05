@@ -49,7 +49,8 @@ Dokumentatiónin av X-Road viðmælur at vevtænastan fyrst verður definera í 
 
 Afturat vanligu WSDL 1.1 spesifikatiónini, so krevur Heldin at nøkur serlig _name space_ og feltir sum eru ásett í WSDL-skjalinum (sí [http://x-road.ee/docs/eng/x-road_service_protocol.pdf](http://x-road.ee/docs/eng/x-road_service_protocol.pdf).
 
-Ein skablón er at finna á fylgjandi skabelón: https://github.com/Klintra/HeldinProducerDemo/blob/master/WSDL%20template/heldinWsdlTemplate.wsdl](https://github.com/Klintra/HeldinProducerDemo/blob/master/WSDL%20template/heldinWsdlTemplate.wsdl).
+Ein skabelón er at finna á fylgjandi leinkji: [https://github.com/Klintra/HeldinProducerDemo/blob/master/WSDL%20template/heldinWsdlTemplate.wsdl](https://github.com/Klintra/HeldinProducerDemo/blob/master/WSDL%20template/heldinWsdlTemplate.wsdl)
+
 
 Kopiera alt innihaldið frá wsdl-skabelóni til ný-stovnaðu WSDL-fíluna. 
 
